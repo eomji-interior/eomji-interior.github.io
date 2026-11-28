@@ -3,4 +3,4 @@
 :HL["/_next/static/media/NotoSerifKR_Regular_subset-s.p.0xb4cv6yvnx1u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/PretendardVariable_subset-s.p.43bjnv1ycs6z7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"VcAm_8jtiY69L6dtFPUsR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"z1rI0TPDtKu1W836eQoQ7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
